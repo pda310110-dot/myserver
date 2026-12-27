@@ -1,0 +1,29 @@
+{
+  "stats": {
+    "minecraft:killed_by": {
+      "minecraft:zombie": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:spruce_log": 2
+    },
+    "minecraft:mined": {
+      "minecraft:spruce_log": 2
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 1402,
+      "minecraft:walk_one_cm": 1455,
+      "minecraft:leave_game": 1,
+      "minecraft:damage_taken": 250,
+      "minecraft:play_time": 16466,
+      "minecraft:jump": 13,
+      "minecraft:time_since_death": 1382,
+      "minecraft:sprint_one_cm": 620,
+      "minecraft:total_world_time": 16466,
+      "minecraft:fly_one_cm": 283,
+      "minecraft:crouch_one_cm": 123,
+      "minecraft:sneak_time": 161,
+      "minecraft:deaths": 1
+    }
+  },
+  "DataVersion": 5023
+}
