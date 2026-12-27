@@ -1,84 +1,75 @@
-[05:21:05] [ServerMain/INFO]: [bootstrap] Running Java 26 (OpenJDK 64-Bit Server VM 26.0.2.1+1; Eclipse Adoptium Temurin-26.0.2.1+1) on Linux 7.0.0-1024-azure (amd64)
-[05:21:05] [ServerMain/INFO]: [bootstrap] Loading Paper 26.3-278-ver/26.3@3ea487e (2026-12-23T17:38:36Z) for Minecraft 26.3
-[05:21:05] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
-[05:21:05] [ServerMain/INFO]: [PluginInitializerManager] Initialized 0 plugins
-[05:21:10] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
-[05:21:10] [ServerMain/INFO]: [com.destroystokyo.paper.profile.PaperServicesDiscoveryService] Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
-[05:21:10] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 753.5ms
-[05:21:13] [Worker-Main-1/INFO]: Loaded 1866 advancements
-[05:21:13] [Server thread/INFO]: Starting minecraft server version 26.3
-[05:21:13] [Server thread/INFO]: Loading properties
-[05:21:13] [Server thread/INFO]: This server is running Paper version 26.3-278-ver/26.3@3ea487e (2026-12-23T17:38:36Z) (Implementing API version 26.3.build.278-stable)
-[05:21:13] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
-[05:21:13] [Server thread/INFO]: Server Ping Player Sample Count: 12
-[05:21:13] [Server thread/INFO]: Using 4 threads for Netty based IO
-[05:21:13] [Server thread/INFO]: [MoonriseCommon] Paper is using 1 worker threads, 1 I/O threads
-[05:21:13] [Paper FMA initialiser/INFO]: [ca.spottedleaf.moonrise.common.util.FMA] FMA supported: true (CPU feature flag)
-[05:21:14] [Server thread/INFO]: Default game type: SURVIVAL
-[05:21:14] [Server thread/INFO]: Generating keypair
-[05:21:14] [Server thread/INFO]: Starting Minecraft server on *:5610
-[05:21:14] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
-[05:21:14] [Server thread/INFO]: Paper: Using OpenSSL 3.x.x (Linux x86_64) cipher from Velocity.
-[05:21:14] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
-[05:21:14] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
-[05:21:14] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
-[05:21:14] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
-[05:21:14] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
-[05:21:14] [Server thread/INFO]: Preparing level "world"
-[05:21:14] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:overworld'...
-[05:21:14] [Server thread/INFO]: Prepared spawn area in 1 ms
-[05:21:14] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
-[05:21:14] [Server thread/INFO]: Prepared spawn area in 0 ms
-[05:21:14] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_end'...
-[05:21:14] [Server thread/INFO]: Preparing spawn area: 100%
-[05:21:14] [Server thread/INFO]: Prepared spawn area in 1 ms
-[05:21:14] [Server thread/INFO]: Done preparing level "world" (0.487s)
-[05:21:14] [Server thread/INFO]: [spark] Starting background profiler...
-[05:21:15] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[05:21:15] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
-[05:21:15] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
-[05:21:15] [Server thread/INFO]: Running delayed init tasks
-[05:21:15] [Server thread/INFO]: Done (10.475s)! For help, type "help"
-[05:21:34] [User Authenticator #0/INFO]: UUID of player DanVN31 is 915bc30b-ec41-376a-8d23-2c3405633ca0
-[05:21:36] [Server thread/INFO]: System chat: DanVN31 joined the game
-[05:21:37] [Server thread/INFO]: DanVN31[/127.227.108.6:56009] logged in with entity id 81 at ([minecraft:overworld]-542.5, 79.0, 1.5)
-[05:21:53] [Server thread/INFO]: DanVN31 issued server command: /gamemode creative
-[05:21:53] [Server thread/INFO]: System chat: [DanVN31: Set own game mode to Creative Mode]
-[05:22:17] [Server thread/INFO]: DanVN31 issued server command: /tps
-[05:23:06] [User Authenticator #1/INFO]: UUID of player FewerSteak1914 is edc6da0c-d07d-3ac0-a19e-74a2f0f3e7a8
-[05:23:09] [Server thread/INFO]: System chat: FewerSteak1914 joined the game
-[05:23:09] [Server thread/INFO]: FewerSteak1914[/127.81.159.212:56251] logged in with entity id 1241 at ([minecraft:overworld]-548.5, 68.0, 0.5)
-[05:23:48] [Server thread/INFO]: DanVN31 issued server command: /gamemode survival
-[05:23:48] [Server thread/INFO]: System chat: [DanVN31: Set own game mode to Survival Mode]
-[05:23:48] [Server thread/INFO]: Stopping server
-[05:23:48] [Server thread/INFO]: Saving players
-[05:23:48] [Server thread/INFO]: DanVN31 lost connection: Server closed
-[05:23:48] [Server thread/INFO]: System chat: DanVN31 left the game
-[05:23:48] [Server thread/INFO]: FewerSteak1914 lost connection: Server closed
-[05:23:48] [Server thread/INFO]: System chat: FewerSteak1914 left the game
-[05:23:48] [Server thread/INFO]: Saving worlds
-[05:23:48] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[05:23:48] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:overworld'
-[05:23:48] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:overworld'
-[05:23:48] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:overworld'
-[05:23:50] [Server thread/INFO]: [ChunkHolderManager] Saved 2345 block chunks, 1184 entity chunks, 0 poi chunks in world 'minecraft:overworld' in 2.27s
-[05:23:50] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:overworld'
-[05:23:50] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:overworld'
-[05:23:50] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
-[05:23:50] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_nether'
-[05:23:50] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_nether'
-[05:23:50] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_nether'
-[05:23:50] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_nether' in 0.00s
-[05:23:50] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_nether'
-[05:23:50] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_nether'
-[05:23:50] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
-[05:23:50] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_end'
-[05:23:50] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_end'
-[05:23:50] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_end'
-[05:23:50] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_end' in 0.00s
-[05:23:50] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_end'
-[05:23:50] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_end'
-[05:23:50] [Server thread/INFO]: Waiting for all RegionFile I/O tasks to complete...
-[05:23:50] [Server thread/INFO]: All RegionFile I/O tasks to complete
-[05:23:50] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
-[05:23:50] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...
+[05:26:16] [ServerMain/INFO]: [bootstrap] Running Java 26 (OpenJDK 64-Bit Server VM 26.0.2.1+1; Eclipse Adoptium Temurin-26.0.2.1+1) on Linux 7.0.0-1024-azure (amd64)
+[05:26:16] [ServerMain/INFO]: [bootstrap] Loading Paper 26.3-278-ver/26.3@3ea487e (2026-12-23T17:38:36Z) for Minecraft 26.3
+[05:26:16] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[05:26:16] [ServerMain/INFO]: [PluginInitializerManager] Initialized 0 plugins
+[05:26:20] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[05:26:20] [ServerMain/INFO]: [com.destroystokyo.paper.profile.PaperServicesDiscoveryService] Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[05:26:20] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 696.4ms
+[05:26:23] [Worker-Main-1/INFO]: Loaded 1866 advancements
+[05:26:24] [Server thread/INFO]: Starting minecraft server version 26.3
+[05:26:24] [Server thread/INFO]: Loading properties
+[05:26:24] [Server thread/INFO]: This server is running Paper version 26.3-278-ver/26.3@3ea487e (2026-12-23T17:38:36Z) (Implementing API version 26.3.build.278-stable)
+[05:26:24] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[05:26:24] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[05:26:24] [Server thread/INFO]: Using 4 threads for Netty based IO
+[05:26:24] [Server thread/INFO]: [MoonriseCommon] Paper is using 1 worker threads, 1 I/O threads
+[05:26:24] [Paper FMA initialiser/INFO]: [ca.spottedleaf.moonrise.common.util.FMA] FMA supported: true (CPU feature flag)
+[05:26:25] [Server thread/INFO]: Default game type: SURVIVAL
+[05:26:25] [Server thread/INFO]: Generating keypair
+[05:26:25] [Server thread/INFO]: Starting Minecraft server on *:5610
+[05:26:25] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+[05:26:25] [Server thread/INFO]: Paper: Using OpenSSL 3.x.x (Linux x86_64) cipher from Velocity.
+[05:26:25] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[05:26:25] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[05:26:25] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[05:26:25] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[05:26:25] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[05:26:25] [Server thread/INFO]: Preparing level "world"
+[05:26:25] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:overworld'...
+[05:26:25] [Server thread/INFO]: Preparing spawn area: 100%
+[05:26:25] [Server thread/INFO]: Prepared spawn area in 4 ms
+[05:26:25] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
+[05:26:25] [Server thread/INFO]: Prepared spawn area in 1 ms
+[05:26:25] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_end'...
+[05:26:25] [Server thread/INFO]: Prepared spawn area in 0 ms
+[05:26:25] [Server thread/INFO]: Done preparing level "world" (0.691s)
+[05:26:26] [Server thread/INFO]: [spark] Starting background profiler...
+[05:26:26] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[05:26:26] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[05:26:26] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[05:26:26] [Server thread/INFO]: Running delayed init tasks
+[05:26:26] [Server thread/INFO]: Done (11.410s)! For help, type "help"
+[05:27:00] [User Authenticator #0/INFO]: UUID of player FewerSteak1914 is edc6da0c-d07d-3ac0-a19e-74a2f0f3e7a8
+[05:27:02] [Server thread/INFO]: System chat: FewerSteak1914 joined the game
+[05:27:02] [Server thread/INFO]: FewerSteak1914[/127.81.159.212:40509] logged in with entity id 72 at ([minecraft:overworld]-545.4036650385143, 68.0, -12.450790067272228)
+[05:27:14] [Server thread/INFO]: FewerSteak1914 lost connection: Disconnected
+[05:27:14] [Server thread/INFO]: System chat: FewerSteak1914 left the game
+[05:28:14] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[05:28:44] [Server thread/INFO]: Stopping server
+[05:28:44] [Server thread/INFO]: Saving players
+[05:28:44] [Server thread/INFO]: Saving worlds
+[05:28:44] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[05:28:44] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:overworld'
+[05:28:44] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:overworld'
+[05:28:44] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:overworld'
+[05:28:44] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:overworld' in 0.00s
+[05:28:44] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:overworld'
+[05:28:44] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:overworld'
+[05:28:44] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[05:28:44] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_nether'
+[05:28:44] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_nether'
+[05:28:44] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_nether'
+[05:28:44] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_nether' in 0.00s
+[05:28:44] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_nether'
+[05:28:44] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_nether'
+[05:28:44] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[05:28:44] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_end'
+[05:28:44] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_end'
+[05:28:44] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_end'
+[05:28:44] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_end' in 0.00s
+[05:28:44] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_end'
+[05:28:44] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_end'
+[05:28:44] [Server thread/INFO]: Waiting for all RegionFile I/O tasks to complete...
+[05:28:44] [Server thread/INFO]: All RegionFile I/O tasks to complete
+[05:28:44] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
+[05:28:44] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...

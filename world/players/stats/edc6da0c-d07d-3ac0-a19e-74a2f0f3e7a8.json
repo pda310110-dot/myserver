@@ -1,16 +1,16 @@
 {
   "stats": {
     "minecraft:custom": {
-      "minecraft:sprint_one_cm": 998,
-      "minecraft:time_since_rest": 787,
-      "minecraft:fall_one_cm": 225,
-      "minecraft:walk_one_cm": 1237,
-      "minecraft:total_world_time": 787,
-      "minecraft:leave_game": 1,
-      "minecraft:fly_one_cm": 2459,
-      "minecraft:play_time": 787,
-      "minecraft:jump": 10,
-      "minecraft:time_since_death": 787
+      "minecraft:sprint_one_cm": 2393,
+      "minecraft:time_since_rest": 1024,
+      "minecraft:fall_one_cm": 450,
+      "minecraft:walk_one_cm": 1318,
+      "minecraft:total_world_time": 1024,
+      "minecraft:leave_game": 2,
+      "minecraft:fly_one_cm": 4455,
+      "minecraft:play_time": 1024,
+      "minecraft:jump": 16,
+      "minecraft:time_since_death": 1024
     }
   },
   "DataVersion": 5023
