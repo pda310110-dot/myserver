@@ -1,474 +1,76 @@
-[02:30:36] [ServerMain/INFO]: [bootstrap] Running Java 26 (OpenJDK 64-Bit Server VM 26.0.1+8; Eclipse Adoptium Temurin-26.0.1+8) on Linux 6.17.0-1020-azure (amd64)
-[02:30:36] [ServerMain/INFO]: [bootstrap] Loading Paper 26.1.2-69-main@76d2ac7 (2026-06-03T17:32:02Z) for Minecraft 26.1.2
-[02:30:37] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
-[02:30:37] [ServerMain/INFO]: [PluginInitializerManager] Initialized 26 plugins
-[02:30:37] [ServerMain/INFO]: [PluginInitializerManager] Paper plugins (2):
- - SmartSpawner (1.6.7), Veinminer (2.10.1)
-[02:30:37] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (24):
- - AxGraves (1.28.1), Clumps (5.0), DeathBack (1.0), FreezeHibernate (1.0), GSit (3.4.2), Geyser-Spigot (2.10.0-SNAPSHOT), HoloMobHealth (2026.1.1.0), ImageFrame (2026.1.2.0), JustTPA (20250220c), LagFixer (1.6.1 [build 143]), LimitedCreative (2.0.1), LuckPerms (5.5.53), Not-Too-Expensive (1.1), OpenInv (5.3.2), ProtocolLib (5.5.0-SNAPSHOT-b723ff3), SetHomePlugin (1.0.0), SkinsRestorer (15.12.4), SleepVote (1.0.0), TabListPing (2.03), TradeCycle (2.0.1), ViaBackwards (5.9.1), ViaRewind (4.1.1), ViaVersion (5.9.1), ViaVersionStatus (4.01)
-[02:30:41] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
-[02:30:41] [ServerMain/WARN]: Error reading pack metadata, attempting fallback type
-com.google.gson.JsonParseException: Pack declared support for versions 16 to 81 but declared main format is 15
-	at com.mojang.serialization.DataResult$Error.getOrThrow(DataResult.java:287) ~[datafixerupper-9.0.19.jar:?]
-	at net.minecraft.server.packs.resources.ResourceMetadata$2.getSection(ResourceMetadata.java:38) ~[paper-26.1.2.jar:26.1.2-69-76d2ac7]
-	at net.minecraft.server.packs.AbstractPackResources.getMetadataSection(AbstractPackResources.java:24) ~[paper-26.1.2.jar:26.1.2-69-76d2ac7]
-	at net.minecraft.server.packs.repository.Pack.readPackMetadata(Pack.java:51) ~[paper-26.1.2.jar:26.1.2-69-76d2ac7]
-	at net.minecraft.server.packs.repository.Pack.readMetaAndCreate(Pack.java:32) ~[paper-26.1.2.jar:26.1.2-69-76d2ac7]
-	at net.minecraft.server.packs.repository.FolderRepositorySource.lambda$loadPacks$0(FolderRepositorySource.java:54) ~[paper-26.1.2.jar:26.1.2-69-76d2ac7]
-	at net.minecraft.server.packs.repository.FolderRepositorySource.discoverPacks(FolderRepositorySource.java:80) ~[paper-26.1.2.jar:26.1.2-69-76d2ac7]
-	at net.minecraft.server.packs.repository.FolderRepositorySource.loadPacks(FolderRepositorySource.java:52) ~[paper-26.1.2.jar:26.1.2-69-76d2ac7]
-	at net.minecraft.server.packs.repository.PackRepository.discoverAvailable(PackRepository.java:52) ~[paper-26.1.2.jar:26.1.2-69-76d2ac7]
-	at net.minecraft.server.packs.repository.PackRepository.reload(PackRepository.java:44) ~[paper-26.1.2.jar:26.1.2-69-76d2ac7]
-	at net.minecraft.server.MinecraftServer.configurePackRepository(MinecraftServer.java:2379) ~[paper-26.1.2.jar:26.1.2-69-76d2ac7]
-	at net.minecraft.server.WorldLoader$PackConfig.createResourceManager(WorldLoader.java:107) ~[paper-26.1.2.jar:26.1.2-69-76d2ac7]
-	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789) ~[?:?]
-	at net.minecraft.util.Util.blockUntilDone(Util.java:1094) ~[paper-26.1.2.jar:26.1.2-69-76d2ac7]
-	at net.minecraft.util.Util.blockUntilDone(Util.java:1083) ~[paper-26.1.2.jar:26.1.2-69-76d2ac7]
-	at net.minecraft.server.Main.main(Main.java:246) ~[paper-26.1.2.jar:26.1.2-69-76d2ac7]
-	at io.papermc.paper.PaperBootstrap.boot(PaperBootstrap.java:21) ~[paper-26.1.2.jar:26.1.2-69-76d2ac7]
-	at org.bukkit.craftbukkit.Main.main(Main.java:204) ~[paper-26.1.2.jar:26.1.2-69-76d2ac7]
-	at io.papermc.paperclip.Paperclip.lambda$main$0(Paperclip.java:42) ~[?:?]
-	at java.base/java.lang.Thread.run(Thread.java:1516) ~[?:?]
-[02:30:44] [Worker-Main-1/ERROR]: Couldn't parse data file 'fokus:is_night' from 'fokus:predicate/is_night.json': DataResult.Error['Failed to parse either. First: No key clock in MapLike[{"condition":"minecraft:time_check","value":{"min":12000,"max":22500},"period":24000}]; Second: Not a json array: {"condition":"minecraft:time_check","value":{"min":12000,"max":22500},"period":24000}']
-[02:30:44] [Worker-Main-1/WARN]: Found loot table element validation problem in {minecraft:entities/parched@minecraft:loot_table}.pools[2].entries[0]: Missing element more_mob_heads:entities/parched of type minecraft:loot_table
-[02:30:44] [Worker-Main-1/WARN]: Found loot table element validation problem in {minecraft:entities/wither@minecraft:loot_table}.pools[0].entries[0]: Missing element incendium:artifact/patron/warping_witherblade of type minecraft:loot_table
-[02:30:44] [Worker-Main-1/WARN]: Found loot table element validation problem in {minecraft:entities/husk@minecraft:loot_table}.pools[2].entries[0]: Missing element more_mob_heads:entities/husk of type minecraft:loot_table
-[02:30:44] [Worker-Main-1/WARN]: Found loot table element validation problem in {minecraft:entities/camel_husk@minecraft:loot_table}.pools[2].entries[0]: Missing element more_mob_heads:entities/camel_husk of type minecraft:loot_table
-[02:30:44] [ServerMain/INFO]: Loaded 2035 recipes
-[02:30:44] [ServerMain/ERROR]: Failed to load function fokus:nxf/_ignored_bz824v3p9
-java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Unknown or incomplete command. See below for error at position 0: <--[HERE]
-	at java.base/java.util.concurrent.CompletableFuture.wrapInCompletionException(CompletableFuture.java:323) ~[?:?]
-	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:359) ~[?:?]
-	at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:364) ~[?:?]
-	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1791) ~[?:?]
-	at net.minecraft.server.packs.resources.SimpleReloadInstance.lambda$prepareTasks$1(SimpleReloadInstance.java:68) ~[paper-26.1.2.jar:26.1.2-69-76d2ac7]
-	at java.base/java.util.concurrent.ForkJoinTask$RunnableExecuteAction.compute(ForkJoinTask.java:1753) ~[?:?]
-	at java.base/java.util.concurrent.ForkJoinTask$RunnableExecuteAction.compute(ForkJoinTask.java:1745) ~[?:?]
-	at java.base/java.util.concurrent.ForkJoinTask$InterruptibleTask.exec(ForkJoinTask.java:1662) ~[?:?]
-	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511) ~[?:?]
-	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?]
-	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?]
-	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?]
-Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Unknown or incomplete command. See below for error at position 0: <--[HERE]
-	at net.minecraft.commands.functions.CommandFunction.fromLines(CommandFunction.java:86) ~[paper-26.1.2.jar:26.1.2-69-76d2ac7]
-	at net.minecraft.server.ServerFunctionLibrary.lambda$reload$3(ServerFunctionLibrary.java:91) ~[paper-26.1.2.jar:26.1.2-69-76d2ac7]
-	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789) ~[?:?]
-	... 8 more
-[02:30:44] [ServerMain/ERROR]: Failed to load function fokus:nxf/c7br
-java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 2: Can't find element 'fokus:is_night' in registry 'minecraft:predicate' at position 116: ...s:is_night<--[HERE]
-	at java.base/java.util.concurrent.CompletableFuture.wrapInCompletionException(CompletableFuture.java:323) ~[?:?]
-	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:359) ~[?:?]
-	at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:364) ~[?:?]
-	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1791) ~[?:?]
-	at net.minecraft.server.packs.resources.SimpleReloadInstance.lambda$prepareTasks$1(SimpleReloadInstance.java:68) ~[paper-26.1.2.jar:26.1.2-69-76d2ac7]
-	at java.base/java.util.concurrent.ForkJoinTask$RunnableExecuteAction.compute(ForkJoinTask.java:1753) ~[?:?]
-	at java.base/java.util.concurrent.ForkJoinTask$RunnableExecuteAction.compute(ForkJoinTask.java:1745) ~[?:?]
-	at java.base/java.util.concurrent.ForkJoinTask$InterruptibleTask.exec(ForkJoinTask.java:1662) ~[?:?]
-	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511) ~[?:?]
-	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?]
-	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?]
-	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?]
-Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 2: Can't find element 'fokus:is_night' in registry 'minecraft:predicate' at position 116: ...s:is_night<--[HERE]
-	at net.minecraft.commands.functions.CommandFunction.fromLines(CommandFunction.java:86) ~[paper-26.1.2.jar:26.1.2-69-76d2ac7]
-	at net.minecraft.server.ServerFunctionLibrary.lambda$reload$3(ServerFunctionLibrary.java:91) ~[paper-26.1.2.jar:26.1.2-69-76d2ac7]
-	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789) ~[?:?]
-	... 8 more
-[02:30:44] [ServerMain/ERROR]: Failed to load function fokus:nxf/rmphof36
-java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Expected whitespace to end one argument, but found trailing data at position 18: ... function <--[HERE]
-	at java.base/java.util.concurrent.CompletableFuture.wrapInCompletionException(CompletableFuture.java:323) ~[?:?]
-	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:359) ~[?:?]
-	at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:364) ~[?:?]
-	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1791) ~[?:?]
-	at net.minecraft.server.packs.resources.SimpleReloadInstance.lambda$prepareTasks$1(SimpleReloadInstance.java:68) ~[paper-26.1.2.jar:26.1.2-69-76d2ac7]
-	at java.base/java.util.concurrent.ForkJoinTask$RunnableExecuteAction.compute(ForkJoinTask.java:1753) ~[?:?]
-	at java.base/java.util.concurrent.ForkJoinTask$RunnableExecuteAction.compute(ForkJoinTask.java:1745) ~[?:?]
-	at java.base/java.util.concurrent.ForkJoinTask$InterruptibleTask.exec(ForkJoinTask.java:1662) ~[?:?]
-	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511) ~[?:?]
-	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?]
-	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?]
-	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?]
-Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Expected whitespace to end one argument, but found trailing data at position 18: ... function <--[HERE]
-	at net.minecraft.commands.functions.CommandFunction.fromLines(CommandFunction.java:86) ~[paper-26.1.2.jar:26.1.2-69-76d2ac7]
-	at net.minecraft.server.ServerFunctionLibrary.lambda$reload$3(ServerFunctionLibrary.java:91) ~[paper-26.1.2.jar:26.1.2-69-76d2ac7]
-	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789) ~[?:?]
-	... 8 more
-[02:30:44] [ServerMain/ERROR]: Failed to load function fokus:nxf/99lru
-java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Can't find element 'fokus:is_night' in registry 'minecraft:predicate' at position 82: ...s:is_night<--[HERE]
-	at java.base/java.util.concurrent.CompletableFuture.wrapInCompletionException(CompletableFuture.java:323) ~[?:?]
-	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:359) ~[?:?]
-	at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:364) ~[?:?]
-	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1791) ~[?:?]
-	at net.minecraft.server.packs.resources.SimpleReloadInstance.lambda$prepareTasks$1(SimpleReloadInstance.java:68) ~[paper-26.1.2.jar:26.1.2-69-76d2ac7]
-	at java.base/java.util.concurrent.ForkJoinTask$RunnableExecuteAction.compute(ForkJoinTask.java:1753) ~[?:?]
-	at java.base/java.util.concurrent.ForkJoinTask$RunnableExecuteAction.compute(ForkJoinTask.java:1745) ~[?:?]
-	at java.base/java.util.concurrent.ForkJoinTask$InterruptibleTask.exec(ForkJoinTask.java:1662) ~[?:?]
-	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511) ~[?:?]
-	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?]
-	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?]
-	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?]
-Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Can't find element 'fokus:is_night' in registry 'minecraft:predicate' at position 82: ...s:is_night<--[HERE]
-	at net.minecraft.commands.functions.CommandFunction.fromLines(CommandFunction.java:86) ~[paper-26.1.2.jar:26.1.2-69-76d2ac7]
-	at net.minecraft.server.ServerFunctionLibrary.lambda$reload$3(ServerFunctionLibrary.java:91) ~[paper-26.1.2.jar:26.1.2-69-76d2ac7]
-	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789) ~[?:?]
-	... 8 more
-[02:30:44] [ServerMain/ERROR]: Failed to load function fokus:nxf/cesvo9
-java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Unknown criterion 'minecraft.custom:minecraft.play_one_minute' at position 33: ...dd fk.ptm <--[HERE]
-	at java.base/java.util.concurrent.CompletableFuture.wrapInCompletionException(CompletableFuture.java:323) ~[?:?]
-	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:359) ~[?:?]
-	at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:364) ~[?:?]
-	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1791) ~[?:?]
-	at net.minecraft.server.packs.resources.SimpleReloadInstance.lambda$prepareTasks$1(SimpleReloadInstance.java:68) ~[paper-26.1.2.jar:26.1.2-69-76d2ac7]
-	at java.base/java.util.concurrent.ForkJoinTask$RunnableExecuteAction.compute(ForkJoinTask.java:1753) ~[?:?]
-	at java.base/java.util.concurrent.ForkJoinTask$RunnableExecuteAction.compute(ForkJoinTask.java:1745) ~[?:?]
-	at java.base/java.util.concurrent.ForkJoinTask$InterruptibleTask.exec(ForkJoinTask.java:1662) ~[?:?]
-	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511) ~[?:?]
-	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?]
-	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?]
-	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?]
-Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Unknown criterion 'minecraft.custom:minecraft.play_one_minute' at position 33: ...dd fk.ptm <--[HERE]
-	at net.minecraft.commands.functions.CommandFunction.fromLines(CommandFunction.java:86) ~[paper-26.1.2.jar:26.1.2-69-76d2ac7]
-	at net.minecraft.server.ServerFunctionLibrary.lambda$reload$3(ServerFunctionLibrary.java:91) ~[paper-26.1.2.jar:26.1.2-69-76d2ac7]
-	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789) ~[?:?]
-	... 8 more
-[02:30:45] [ServerMain/INFO]: Loaded 2107 advancements
-[02:30:45] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
-[02:30:45] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 294.3ms
-[02:30:45] [Server thread/INFO]: Starting minecraft server version 26.1.2
-[02:30:45] [Server thread/INFO]: Loading properties
-[02:30:45] [Server thread/INFO]: This server is running Paper version 26.1.2-69-main@76d2ac7 (2026-06-03T17:32:02Z) (Implementing API version 26.1.2.build.69-stable)
-[02:30:45] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
-[02:30:45] [Server thread/INFO]: Server Ping Player Sample Count: 12
-[02:30:45] [Server thread/INFO]: Using 4 threads for Netty based IO
-[02:30:46] [Server thread/INFO]: [MoonriseCommon] Paper is using 1 worker threads, 1 I/O threads
-[02:30:46] [Server thread/INFO]: Default game type: SURVIVAL
-[02:30:46] [Server thread/INFO]: Generating keypair
-[02:30:46] [Server thread/INFO]: Starting Minecraft server on *:5610
-[02:30:46] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
-[02:30:46] [Server thread/INFO]: Paper: Using OpenSSL 3.x.x (Linux x86_64) cipher from Velocity.
-[02:30:47] [Server thread/INFO]: [SpigotLibraryLoader] [OpenInv] Loading 1 libraries... please wait
-[02:30:47] [Server thread/INFO]: [SpigotLibraryLoader] [OpenInv] Loaded library /home/runner/work/myserver/myserver/libraries/org/xerial/sqlite-jdbc/3.49.1.0/sqlite-jdbc-3.49.1.0.jar
-[02:30:47] [Server thread/INFO]: [SpigotLibraryLoader] [LagFixer] Loading 1 libraries... please wait
-[02:30:47] [Server thread/INFO]: [SpigotLibraryLoader] [LagFixer] Loaded library /home/runner/work/myserver/myserver/libraries/com/github/oshi/oshi-core/7.2.0/oshi-core-7.2.0.jar
-[02:30:47] [Server thread/INFO]: [SpigotLibraryLoader] [LagFixer] Loaded library /home/runner/work/myserver/myserver/libraries/com/github/oshi/oshi-common/7.2.0/oshi-common-7.2.0.jar
-[02:30:47] [Server thread/INFO]: [SpigotLibraryLoader] [LagFixer] Loaded library /home/runner/work/myserver/myserver/libraries/net/java/dev/jna/jna-jpms/5.18.1/jna-jpms-5.18.1.jar
-[02:30:47] [Server thread/INFO]: [SpigotLibraryLoader] [LagFixer] Loaded library /home/runner/work/myserver/myserver/libraries/net/java/dev/jna/jna-platform-jpms/5.18.1/jna-platform-jpms-5.18.1.jar
-[02:30:47] [Server thread/INFO]: [SpigotLibraryLoader] [LagFixer] Loaded library /home/runner/work/myserver/myserver/libraries/org/slf4j/slf4j-api/2.0.18/slf4j-api-2.0.18.jar
-[02:30:47] [Server thread/INFO]: [ViaVersion] Loading server plugin ViaVersion v5.9.1
-[02:30:47] [Server thread/INFO]: [ViaVersion] ViaVersion 5.9.1 is now loaded. Registering protocol transformers and injecting...
-[02:30:47] [Via-Mappingloader-1/INFO]: [ViaVersion] Loading block connection mappings ...
-[02:30:47] [Server thread/INFO]: [ViaBackwards] Loading translations...
-[02:30:47] [Server thread/INFO]: [ViaBackwards] Registering protocols...
-[02:30:48] [Server thread/INFO]: [ViaRewind] Registering protocols...
-[02:30:48] [Server thread/INFO]: [ViaBackwards] Loading server plugin ViaBackwards v5.9.1
-[02:30:48] [Server thread/INFO]: [ProtocolLib] Loading server plugin ProtocolLib v5.5.0-SNAPSHOT-b723ff3
-[02:30:48] [Server thread/WARN]: [ProtocolLib] Version (MC: 26.1.2) has not yet been tested! Proceed with caution.
-[02:30:48] [Server thread/INFO]: [ViaRewind] Loading server plugin ViaRewind v4.1.1
-[02:30:48] [Server thread/INFO]: [Geyser-Spigot] Loading server plugin Geyser-Spigot v2.10.0-SNAPSHOT
-[02:30:48] [Server thread/INFO]: [Geyser-Spigot] Loading extensions...
-[02:30:48] [Server thread/INFO]: [Geyser-Spigot] Loaded 0 extension(s)
-[02:30:48] [Server thread/INFO]: [OpenInv] Loading server plugin OpenInv v5.3.2
-[02:30:48] [Server thread/INFO]: [DeathBack] Loading server plugin DeathBack v1.0
-[02:30:48] [Server thread/INFO]: [TabListPing] Loading server plugin TabListPing v2.03
-[02:30:48] [Server thread/INFO]: [SetHomePlugin] Loading server plugin SetHomePlugin v1.0.0
-[02:30:48] [Server thread/INFO]: [LimitedCreative] Loading server plugin LimitedCreative v2.0.1
-[02:30:48] [Server thread/INFO]: [ImageFrame] Loading server plugin ImageFrame v2026.1.2.0
-[02:30:48] [Server thread/INFO]: [TradeCycle] Loading server plugin TradeCycle v2.0.1
-[02:30:48] [Server thread/INFO]: [HoloMobHealth] Loading server plugin HoloMobHealth v2026.1.1.0
-[02:30:48] [Server thread/INFO]: [Veinminer] Loading server plugin Veinminer v2.10.1
-[02:30:48] [Server thread/INFO]: [Veinminer] Detected platform: Paper
-[02:30:48] [Server thread/INFO]: [LuckPerms] Loading server plugin LuckPerms v5.5.53
-[02:30:48] [Server thread/INFO]: [LuckPerms] Loading configuration...
-[02:30:49] [Server thread/INFO]: [FreezeHibernate] Loading server plugin FreezeHibernate v1.0
-[02:30:49] [Server thread/INFO]: [AxGraves] Loading server plugin AxGraves v1.28.1
-[02:30:49] [Server thread/INFO]: [ViaVersionStatus] Loading server plugin ViaVersionStatus v4.01
-[02:30:49] [Server thread/INFO]: [GSit] Loading server plugin GSit v3.4.2
-[02:30:49] [Server thread/INFO]: [JustTPA] Loading server plugin JustTPA v20250220c
-[02:30:49] [Server thread/INFO]: [SmartSpawner] Loading server plugin SmartSpawner v1.6.7
-[02:30:49] [Server thread/INFO]: [[38;5;11m⚡[0m] Loading server plugin LagFixer v1.6.1 [build 143]
-[02:30:49] [Server thread/INFO]: [SkinsRestorer] Loading server plugin SkinsRestorer v15.12.4
-[02:30:49] [Server thread/INFO]: [Not-Too-Expensive] Loading server plugin Not-Too-Expensive v1.1
-[02:30:49] [Server thread/INFO]: [Clumps] Loading server plugin Clumps v5.0
-[02:30:49] [Server thread/INFO]: [SleepVote] Loading server plugin SleepVote v1.0.0
-[02:30:49] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
-[02:30:49] [Server thread/INFO]: [ProtocolLib] Enabling ProtocolLib v5.5.0-SNAPSHOT-b723ff3
-[02:30:49] [Server thread/INFO]: [ViaRewind] Enabling ViaRewind v4.1.1
-[02:30:49] [Server thread/INFO]: [Veinminer] Enabling Veinminer v2.10.1
-[02:30:49] [Server thread/INFO]: [LuckPerms] Enabling LuckPerms v5.5.53
-[02:30:49] [DefaultDispatcher-worker-1/WARN]: [de.miraculixx.veinminer.Veinminer] veinminer is outdated (26.1.2). Installed: 2.10.1 -> Latest: 2.11.1
-[02:30:49] [Server thread/INFO]:         __    
-[02:30:49] [Server thread/INFO]:   |    |__)   LuckPerms v5.5.53
-[02:30:49] [Server thread/INFO]:   |___ |      Running on Bukkit - Paper
-[02:30:49] [Server thread/INFO]: 
-[02:30:49] [Server thread/INFO]: [LuckPerms] Loading storage provider... [H2]
-[02:30:50] [Server thread/INFO]: [LuckPerms] Loading internal permission managers...
-[02:30:50] [Server thread/INFO]: [LuckPerms] Performing initial data load...
-[02:30:50] [Server thread/INFO]: [LuckPerms] Successfully enabled. (took 1083ms)
-[02:30:50] [Server thread/INFO]: [SkinsRestorer] Enabling SkinsRestorer v15.12.4
-[02:30:50] [Server thread/INFO]: [SkinsRestorer] Running on Minecraft 26.1.2.
-[02:30:51] [Server thread/INFO]: [SkinsRestorer] Using paper join listener!
-[02:30:51] [Server thread/INFO]: [Clumps] Enabling Clumps v5.0
-[02:30:51] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
-[02:30:51] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
-[02:30:51] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
-[02:30:51] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
-[02:30:51] [Server thread/INFO]: Preparing level "world"
-[02:30:51] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] ----------------------------------------------
-[02:30:51] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     +===================+
-[02:30:51] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     |   SkinsRestorer   |
-[02:30:51] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     |-------------------|
-[02:30:51] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     |  Standalone Mode  |
-[02:30:51] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     +===================+
-[02:30:51] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] ----------------------------------------------
-[02:30:51] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     Version: 15.12.4
-[02:30:51] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     Commit: a5b2c20
-[02:30:51] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     This is the latest version!
-[02:30:51] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] ----------------------------------------------
-[02:30:51] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] Do you have issues? Read our troubleshooting guide: https://skinsrestorer.net/docs/troubleshooting
-[02:30:51] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] Want to support SkinsRestorer or receive priority support? Become a supporter: https://skinsrestorer.net/pricing
-[02:30:52] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:overworld'...
-[02:30:52] [Server thread/INFO]: Preparing spawn area: 100%
-[02:30:52] [Server thread/INFO]: Prepared spawn area in 2 ms
-[02:30:52] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
-[02:30:52] [Server thread/INFO]: Prepared spawn area in 1 ms
-[02:30:52] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_end'...
-[02:30:52] [Server thread/INFO]: Prepared spawn area in 1 ms
-[02:30:52] [Server thread/INFO]: Done preparing level "world" (0.787s)
-[02:30:52] [Server thread/INFO]: [ViaVersion] Enabling ViaVersion v5.9.1
-[02:30:52] [Server thread/INFO]: [ViaVersion] ViaVersion detected server version: 26.1-26.1.2 (775)
-[02:30:52] [Server thread/INFO]: [ViaBackwards] Enabling ViaBackwards v5.9.1
-[02:30:52] [Server thread/INFO]: [Geyser-Spigot] Enabling Geyser-Spigot v2.10.0-SNAPSHOT
-[02:30:53] [Server thread/INFO]: [OpenInv] Enabling OpenInv v5.3.2
-[02:30:53] [Server thread/INFO]: [DeathBack] Enabling DeathBack v1.0
-[02:30:53] [Server thread/INFO]: [DeathBack] Plugin loaded!
-[02:30:53] [Server thread/INFO]: [DeathBack] 
-[02:30:53] [Server thread/INFO]: [DeathBack] DeathBack
-[02:30:53] [Server thread/INFO]: [DeathBack] Made by p1xEL_mc
-[02:30:53] [Server thread/INFO]: [DeathBack] Thanks for using!
-[02:30:53] [Server thread/INFO]: [DeathBack] 
-[02:30:53] [Server thread/INFO]: [TabListPing] Enabling TabListPing v2.03
-[02:30:53] [Server thread/INFO]: [TabListPing] Detected 26.1.2.build.69, using net.minecraft.network.protocol.common.ClientboundKeepAlivePacket & net.minecraft.network.protocol.common.ServerboundKeepAlivePacket
-[02:30:53] [Server thread/INFO]: [TabListPing] Metrics enabled if allowed by plugins/bStats/config.yml
-[02:30:53] [Server thread/INFO]: [SetHomePlugin] Enabling SetHomePlugin v1.0.0
-[02:30:53] [Server thread/INFO]: [SetHomePlugin] SetHomePlugin enabled con sistema de permisos dinámicos
-[02:30:53] [Server thread/INFO]: [LimitedCreative] Enabling LimitedCreative v2.0.1
-[02:30:53] [Server thread/WARN]: Plugin 'LimitedCreative' is creating timing 'Commands' - this is deprecated behavior, please report it to the authors: Adelemphii
-[02:30:53] [Server thread/WARN]: Plugin 'LimitedCreative' is creating timing 'Command: limitedcreative' - this is deprecated behavior, please report it to the authors: Adelemphii
-[02:30:53] [Server thread/WARN]: Plugin 'LimitedCreative' is creating timing 'Command: limitedcreative reload' - this is deprecated behavior, please report it to the authors: Adelemphii
-[02:30:53] [Server thread/WARN]: Plugin 'LimitedCreative' is creating timing 'Command: limitedcreative give' - this is deprecated behavior, please report it to the authors: Adelemphii
-[02:30:53] [Server thread/WARN]: Plugin 'LimitedCreative' is creating timing 'Command: limitedcreative nightvision' - this is deprecated behavior, please report it to the authors: Adelemphii
-[02:30:53] [Server thread/WARN]: Plugin 'LimitedCreative' is creating timing 'Command: limitedcreative give nightvision' - this is deprecated behavior, please report it to the authors: Adelemphii
-[02:30:53] [Server thread/WARN]: Plugin 'LimitedCreative' is creating timing 'Command: limitedcreative info' - this is deprecated behavior, please report it to the authors: Adelemphii
-[02:30:53] [Server thread/WARN]: Plugin 'LimitedCreative' is creating timing 'Command: limitedcreative' - this is deprecated behavior, please report it to the authors: Adelemphii
-[02:30:53] [Server thread/WARN]: Plugin 'LimitedCreative' is creating timing 'Command: limitedcreative help' - this is deprecated behavior, please report it to the authors: Adelemphii
-[02:30:53] [Server thread/WARN]: Plugin 'LimitedCreative' is creating timing 'Command: limitedcreative self' - this is deprecated behavior, please report it to the authors: Adelemphii
-[02:30:53] [Server thread/WARN]: Plugin 'LimitedCreative' is creating timing 'Command: playerlist' - this is deprecated behavior, please report it to the authors: Adelemphii
-[02:30:53] [Server thread/INFO]: [ImageFrame] Enabling ImageFrame v2026.1.2.0
-[02:30:53] [Server thread/INFO]: [ImageFrame] ImageFrame has hooked into ViaVersion!
-[02:30:56] [Server thread/INFO]: [ImageFrame] Registered ImageMapLoader imageframe:url_static
-[02:30:56] [Server thread/INFO]: [ImageFrame] Registered ImageMapLoader imageframe:url_animated
-[02:30:56] [Server thread/INFO]: [ImageFrame] Registered ImageMapLoader imageframe:url_static_overlay
-[02:30:56] [Server thread/INFO]: [ImageFrame] Registered ImageMapLoader imageframe:non_updatable_static
-[02:30:56] [Server thread/INFO]: [ImageFrame] Registered MediaLoader imageframe:gif_reader to ImageMapLoader imageframe:url_animated
-[02:30:56] [Server thread/INFO]: [ImageFrame] Registered MediaLoader imageframe:imageio to ImageMapLoader imageframe:url_static
-[02:30:56] [Server thread/INFO]: [ImageFrame] Registered MediaLoader imageframe:imageio to ImageMapLoader imageframe:url_static_overlay
-[02:30:56] [Server thread/INFO]: [ImageFrame] ImageFrame has been Enabled!
-[02:30:56] [Server thread/INFO]: [TradeCycle] Enabling TradeCycle v2.0.1
-[02:30:56] [Server thread/INFO]: [HoloMobHealth] Enabling HoloMobHealth v2026.1.1.0
-[02:30:59] [Server thread/INFO]: [HoloMobHealth] No custom ProtocolProvider provided, using default ProtocolLib provider.
-[02:31:00] [Server thread/INFO]: [HoloMobHealth] Loading languages...
-[02:31:00] [Server thread/INFO]: [HoloMobHealth] Opened Sqlite database successfully
-[02:31:00] [Server thread/INFO]: [HoloMobHealth] HoloMobHealth has been Enabled!
-[02:31:00] [Server thread/INFO]: [FreezeHibernate] Enabling FreezeHibernate v1.0
-[02:31:00] [Server thread/INFO]: [AxGraves] Enabling AxGraves v1.28.1
-[02:31:00] [Server thread/INFO]: [ViaVersionStatus] Enabling ViaVersionStatus v4.01
-[02:31:00] [Server thread/INFO]: [ViaVersionStatus] Metrics enabled if allowed by plugins/bStats/config.yml
-[02:31:00] [Server thread/INFO]: [GSit] Enabling GSit v3.4.2
-[02:31:00] [Server thread/INFO]: [GSit] The plugin was successfully enabled.
-[02:31:00] [Server thread/INFO]: [JustTPA] Enabling JustTPA v20250220c
-[02:31:00] [Server thread/INFO]: [JustTPA] JustTPA initialized
-[02:31:00] [Server thread/INFO]: [JustTPA] bStats enabled
-[02:31:00] [Server thread/INFO]: [JustTPA] Checking for updates...
-[02:31:00] [Server thread/INFO]: [SmartSpawner] Enabling SmartSpawner v1.6.7
-[02:31:00] [Server thread/INFO]: [SmartSpawner] Server supports DataComponent API (Paper 1.21.5+)
-[02:31:00] [Server thread/INFO]: [SmartSpawner] Running on standard Paper server.
-[02:31:00] [Server thread/WARN]: [SmartSpawner] Vault not found! Selling items from spawner will be disabled.
-[02:31:00] [Server thread/INFO]: [SmartSpawner] No compatible shop plugins found. Shop integration is disabled.
-[02:31:00] [Server thread/INFO]: [SmartSpawner] Using YAML file storage mode.
-[02:31:01] [Server thread/INFO]: [SmartSpawner] Initial spawner load complete. Loaded: 0, Pending (missing worlds): 0
-[02:31:01] [Server thread/INFO]: [SmartSpawner] SmartSpawner has been enabled! (Loaded in 201ms)
-[02:31:01] [Server thread/INFO]: [[38;5;11m⚡[0m] Enabling LagFixer v1.6.1 [build 143]
-[02:31:01] [ForkJoinPool.commonPool-worker-1/INFO]: [SmartSpawner] -----------------------------------------------------
-[02:31:01] [ForkJoinPool.commonPool-worker-1/INFO]: [SmartSpawner]   SmartSpawner - Update Available
-[02:31:01] [ForkJoinPool.commonPool-worker-1/INFO]: [SmartSpawner] -----------------------------------------------------
-[02:31:01] [ForkJoinPool.commonPool-worker-1/INFO]: [SmartSpawner]   Current version  :  1.6.7
-[02:31:01] [ForkJoinPool.commonPool-worker-1/INFO]: [SmartSpawner]   Latest version   :  1.7.0.2
-[02:31:01] [ForkJoinPool.commonPool-worker-1/INFO]: [SmartSpawner]   Download         :  https://modrinth.com/plugin/9tQwxSFr/version/1.7.0.2
-[02:31:01] [ForkJoinPool.commonPool-worker-1/INFO]: [SmartSpawner] -----------------------------------------------------
-[02:31:01] [Server thread/INFO]: [[38;5;11m⚡[0m] 
-
-LagFixer 1.6.1 [build 143] - Best Performance Solution!
-░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
-░██╗░░░░░░█████╗░░██████╗░░░███████╗██╗██╗░░██╗███████╗██████╗░░
-░██║░░░░░██╔══██╗██╔════╝░░░██╔════╝██║╚██╗██╔╝██╔════╝██╔══██╗░
-░██║░░░░░███████║██║░░███╗░░█████╗░░██║░╚███╔╝░█████╗░░██████╔╝░
-░██║░░░░░██╔══██║██║░░░██║░░██╔══╝░░██║░██╔██╗░██╔══╝░░██╔══██╗░
-░███████╗██║░░██║╚██████╔╝░░██║░░░░░██║██╔╝░██╗███████╗██║░░██║░
-░╚══════╝╚═╝░░╚═╝░╚═════╝░░░╚═╝░░░░░╚═╝╚═╝░░╚═╝╚══════╝╚═╝░░╚═╝░
-░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
-Remember to leave a rating! ★ ★ ★ ★ ★
-
-
-[02:31:01] [Server thread/INFO]: [[38;5;11m⚡[0m] (ErrorsManager) -> Enabling manager...
-[02:31:01] [Server thread/INFO]: [[38;5;11m⚡[0m]  • Started listening console for LagFixer errors!
-[02:31:01] [Server thread/INFO]: [[38;5;11m⚡[0m] (ErrorsManager) -> Enabled manager in 3.072ms!
-[02:31:01] [Server thread/INFO]: [[38;5;11m⚡[0m] (ConfigManager) -> Enabling manager...
-[02:31:01] [Server thread/INFO]: [[38;5;11m⚡[0m] (ConfigManager) -> Enabled manager in 47.175ms!
-[02:31:01] [Server thread/INFO]: [[38;5;11m⚡[0m] (SupportManager) -> Enabling manager...
-[02:31:01] [Server thread/INFO]: [[38;5;11m⚡[0m]  • Loaded fork support ~ xyz.lychee.lagfixer.support.PaperSupport
-[02:31:01] [Server thread/INFO]: [[38;5;11m⚡[0m]  • Loaded nms support ~ xyz.lychee.lagfixer.nms.v26_1.SupportNms
-[02:31:01] [Server thread/INFO]: [[38;5;11m⚡[0m] (SupportManager) -> Enabled manager in 6.432ms!
-[02:31:01] [Server thread/INFO]: [[38;5;11m⚡[0m] (HookManager) -> Enabling manager...
-[02:31:01] [Server thread/INFO]: [[38;5;11m⚡[0m] (HookManager) -> Enabled manager in 0.033ms!
-[02:31:01] [Server thread/INFO]: [[38;5;11m⚡[0m] (MetricsManager) -> Enabling manager...
-[02:31:01] [Server thread/INFO]: [[38;5;11m⚡[0m] (MetricsManager) -> Enabled manager in 2.101ms!
-[02:31:01] [Server thread/INFO]: [[38;5;11m⚡[0m] (UpdaterManager) -> Enabling manager...
-[02:31:01] [Server thread/INFO]: [[38;5;11m⚡[0m] (UpdaterManager) -> Enabled manager in 3.032ms!
-[02:31:01] [Server thread/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
-[02:31:01] [Server thread/INFO]: [[38;5;11m⚡[0m] (ModuleManager) -> Enabling manager...
-[02:31:01] [Server thread/INFO]: [[38;5;11m⚡[0m]  • Successfully loaded module RedstoneLimiter in 4.165ms!
-[02:31:01] [Server thread/INFO]: [[38;5;11m⚡[0m]  • Successfully loaded module InstantLeafDecay in 1.545ms!
-[02:31:01] [Folia Async Scheduler Thread #2/INFO]: [GSit] New version available: 3.5.1! Current version: 3.4.2! Download the latest version: https://hangar.papermc.io/gecolay/GSit
-[02:31:01] [Server thread/INFO]: [[38;5;11m⚡[0m]  • Successfully loaded module WorldCleaner in 5.027ms!
-[02:31:01] [Server thread/INFO]: [[38;5;11m⚡[0m]  • Successfully loaded module LagShield in 3.744ms!
-[02:31:01] [Server thread/INFO]: [[38;5;11m⚡[0m]  • Successfully loaded module ExplosionOptimizer in 2.862ms!
-[02:31:01] [Server thread/INFO]: [[38;5;11m⚡[0m]  • Successfully loaded module ConsoleFilter in 2.48ms!
-[02:31:01] [Server thread/INFO]: [[38;5;11m⚡[0m]  • Successfully loaded module AbilityLimiter in 1.803ms!
-[02:31:01] [Server thread/INFO]: [[38;5;11m⚡[0m]  • Successfully loaded module VehicleMotionReducer in 6.783ms!
-[02:31:01] [Server thread/INFO]: [[38;5;11m⚡[0m] (ModuleManager) -> Enabled manager in 67.419ms!
-[02:31:01] [Server thread/INFO]: [[38;5;11m⚡[0m] (CommandManager) -> Enabling manager...
-[02:31:01] [Server thread/INFO]: [[38;5;11m⚡[0m] (CommandManager) -> Enabled manager in 40.22ms!
-[02:31:01] [Server thread/INFO]: [[38;5;11m⚡[0m] Remember to leave a rating! ★ ★ ★ ★ ★
-[02:31:01] [Server thread/INFO]: [[38;5;11m⚡[0m] ❤ Support us https://ko-fi.com/lajczik
-[02:31:01] [Server thread/INFO]: [Not-Too-Expensive] Enabling Not-Too-Expensive v1.1
-[02:31:01] [Server thread/INFO]: [SleepVote] Enabling SleepVote v1.0.0
-[02:31:01] [Server thread/INFO]: [SleepVote] SleepVote has been enabled.
-[02:31:01] [Server thread/INFO]: [spark] Starting background profiler...
-[02:31:02] [Server thread/INFO]: [Geyser-Spigot] ******************************************
-[02:31:02] [Server thread/INFO]: [Geyser-Spigot] 
-[02:31:02] [Server thread/INFO]: [Geyser-Spigot] Loading Geyser version 2.10.0-b1162 (git-master-689f4d7)
-[02:31:02] [Server thread/INFO]: [Geyser-Spigot] 
-[02:31:02] [Server thread/INFO]: [Geyser-Spigot] ******************************************
-[02:31:04] [GeyserServer-3-1/INFO]: [Geyser-Spigot] Started Geyser on UDP port 7410
-[02:31:04] [Server thread/INFO]: [Geyser-Spigot] Done (2.675s)! Run /geyser help for help!
-[02:31:05] [ForkJoinPool.commonPool-worker-3/INFO]: [Geyser-Spigot] There's a new Geyser update available to support Bedrock version 26.33. Download it here: https://geysermc.org/download
-[02:31:05] [Server thread/INFO]: [FreezeHibernate] Server is frozen until a player joins.
-[02:31:05] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[02:31:05] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
-[02:31:05] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
-[02:31:05] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
-[02:31:05] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[02:31:05] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[02:31:05] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
-[02:31:05] [Server thread/INFO]: Running delayed init tasks
-[02:31:05] [Craft Scheduler Thread - 2 - ViaVersion/INFO]: [ViaVersion] Finished mapping loading, shutting down loader executor.
-[02:31:05] [Server thread/INFO]: [de.miraculixx.veinminer.Veinminer] All events enabled!
-[02:31:05] [Server thread/INFO]: Done (29.141s)! For help, type "help"
-[02:31:05] [Craft Scheduler Thread - 4 - ImageFrame/INFO]: [ImageFrame] Data loading completed! Loaded 0 ImageMaps!
-[02:31:05] [Craft Scheduler Thread - 5 - TradeCycle/WARN]: [TradeCycle] A new version of TradeCycle is available: 2.1.0. You are using version: 2.0.1
-[02:31:05] [Craft Scheduler Thread - 5 - TradeCycle/WARN]: [TradeCycle] Download the latest version at: https://modrinth.com/plugin/tradecycle#download
-[02:31:05] [Server thread/WARN]: [ViaVersion] There is a newer plugin version available: 5.11.0, you're on: 5.9.1
-[02:31:05] [Craft Scheduler Thread - 1 - JustTPA/WARN]: [JustTPA] Failed to check for updates
-[02:31:06] [Paper Async Task Handler Thread - 1/INFO]: *** Currently you are 5 build(s) behind ***
-[02:31:06] [Paper Async Task Handler Thread - 1/INFO]: *** It is highly recommended to download the latest build from https://papermc.io/downloads/paper ***
-[02:31:06] [Craft Scheduler Thread - 6 - HoloMobHealth/INFO]: [HoloMobHealth] Loaded all 1 languages!
-[02:31:08] [Craft Scheduler Thread - 6 - AxGraves/INFO]: AxGraves »  There is a new version of AxGraves available! (current: 1.28.1 | latest: 1.29.0)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] ViaVersion supported protocols:
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.7.2-1.7.5(4)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.7.6-1.7.10(5)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.8.x(47)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.9(107)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.9.1(108)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.9.2(109)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.9.3-1.9.4(110)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.10.x(210)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.11(315)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.11.1-1.11.2(316)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.12(335)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.12.1(338)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.12.2(340)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.13(393)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.13.1(401)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.13.2(404)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.14(477)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.14.1(480)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.14.2(485)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.14.3(490)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.14.4(498)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.15(573)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.15.1(575)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.15.2(578)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.16(735)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.16.1(736)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.16.2(751)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.16.3(753)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.16.4-1.16.5(754)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.17(755)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.17.1(756)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.18-1.18.1(757)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.18.2(758)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.19(759)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.19.1-1.19.2(760)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.19.3(761)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.19.4(762)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.20-1.20.1(763)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.20.2(764)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.20.3-1.20.4(765)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.20.5-1.20.6(766)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.21-1.21.1(767)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.21.2-1.21.3(768)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.21.4(769)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.21.5(770)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.21.6(771)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.21.7-1.21.8(772)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.21.9-1.21.10(773)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 1.21.11(774)
-[02:31:10] [Server thread/INFO]: [ViaVersionStatus] 26.1-26.1.2(775)
-[02:31:10] [Craft Scheduler Thread - 7 - HoloMobHealth/INFO]: [HoloMobHealth] A new version is available on SpigotMC: 2026.1.2
-[02:31:10] [Craft Scheduler Thread - 7 - HoloMobHealth/INFO]: Download: https://www.spigotmc.org/resources/75975
-[02:31:21] [GeyserServerChild-4-1/INFO]: [Geyser-Spigot] Player connected with username quynhanh4187 (924)
-[02:31:21] [localSession-7-2/INFO]: [Geyser-Spigot] quynhanh4187 (logged in as: quynhanh4187) has connected to the Java server
-[02:31:21] [User Authenticator #0/INFO]: UUID of player quynhanh4187 is 9d198203-f0c3-3904-96aa-e33e4dcb5a8d
-[02:31:21] [Server thread/INFO]: [HorriblePlayerLoginEventHack] You have plugins listening to the PlayerLoginEvent, this will cause re-configuration APIs to be unavailable: [LuckPerms, ProtocolLib]
-[02:31:22] [Server thread/INFO]: [LimitedCreative] [ACF] Can't read players locale, you will be unable to automatically detect players language. Only Bukkit 1.7+ is supported for this.
-[02:31:22] [Server thread/INFO]: [LimitedCreative] [ACF] java.lang.NoSuchFieldException: locale
-[02:31:22] [Server thread/INFO]: [LimitedCreative] [ACF] 	at java.base/java.lang.Class.getDeclaredField(Class.java:2382)
-[02:31:22] [Server thread/INFO]: [LimitedCreative] [ACF] 	at LimitedCreative.jar//co.aikar.commands.BukkitCommandManager.readPlayerLocale(BukkitCommandManager.java:318)
-[02:31:22] [Server thread/INFO]: [LimitedCreative] [ACF] 	at LimitedCreative.jar//co.aikar.commands.ACFBukkitListener.onPlayerJoin(ACFBukkitListener.java:57)
-[02:31:22] [Server thread/INFO]: [LimitedCreative] [ACF] 	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80)
-[02:31:22] [Server thread/INFO]: [LimitedCreative] [ACF] 	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71)
-[02:31:22] [Server thread/INFO]: [LimitedCreative] [ACF] 	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54)
-[02:31:22] [Server thread/INFO]: [LimitedCreative] [ACF] 	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131)
-[02:31:22] [Server thread/INFO]: [LimitedCreative] [ACF] 	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628)
-[02:31:22] [Server thread/INFO]: [LimitedCreative] [ACF] 	at net.minecraft.server.players.PlayerList.placeNewPlayer(PlayerList.java:242)
-[02:31:22] [Server thread/INFO]: [LimitedCreative] [ACF] 	at net.minecraft.server.network.config.PrepareSpawnTask$Ready.spawn(PrepareSpawnTask.java:312)
-[02:31:22] [Server thread/INFO]: [LimitedCreative] [ACF] 	at net.minecraft.server.network.config.PrepareSpawnTask.spawnPlayer(PrepareSpawnTask.java:137)
-[02:31:22] [Server thread/INFO]: [LimitedCreative] [ACF] 	at net.minecraft.server.network.ServerConfigurationPacketListenerImpl.handleConfigurationFinished(ServerConfigurationPacketListenerImpl.java:205)
-[02:31:22] [Server thread/INFO]: [LimitedCreative] [ACF] 	at net.minecraft.network.protocol.configuration.ServerboundFinishConfigurationPacket.handle(ServerboundFinishConfigurationPacket.java:22)
-[02:31:22] [Server thread/INFO]: [LimitedCreative] [ACF] 	at net.minecraft.network.protocol.configuration.ServerboundFinishConfigurationPacket.handle(ServerboundFinishConfigurationPacket.java:8)
-[02:31:22] [Server thread/INFO]: [LimitedCreative] [ACF] 	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:97)
-[02:31:22] [Server thread/INFO]: [LimitedCreative] [ACF] 	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33)
-[02:31:22] [Server thread/INFO]: [LimitedCreative] [ACF] 	at net.minecraft.server.MinecraftServer.runAllTasksAtTickStart(MinecraftServer.java:1219)
-[02:31:22] [Server thread/INFO]: [LimitedCreative] [ACF] 	at net.minecraft.server.MinecraftServer.processPacketsAndTick(MinecraftServer.java:1702)
-[02:31:22] [Server thread/INFO]: [LimitedCreative] [ACF] 	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1373)
-[02:31:22] [Server thread/INFO]: [LimitedCreative] [ACF] 	at net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:304)
-[02:31:22] [Server thread/INFO]: [LimitedCreative] [ACF] 	at java.base/java.lang.Thread.run(Thread.java:1516)
-[02:31:22] [Server thread/INFO]: [FreezeHibernate] A player joined. Server is now unfrozen.
-[02:31:22] [Server thread/INFO]: quynhanh4187 joined the game
-[02:31:22] [Server thread/INFO]: quynhanh4187[/127.27.36.45:0] logged in with entity id 5 at ([minecraft:overworld]26.517498, 112.0, 6272.2124)
-[02:32:56] [Server thread/INFO]: quynhanh4187 issued server command: /lc
-[02:34:29] [Server thread/INFO]: quynhanh4187 issued server command: /lc
-[02:52:44] [GeyserServerChild-4-1/INFO]: [Geyser-Spigot] quynhanh4187 has disconnected from the Java server because of Bedrock client disconnected
-[02:52:44] [Server thread/INFO]: quynhanh4187 lost connection: Disconnected
-[02:52:44] [Server thread/INFO]: [FreezeHibernate] Last player disconnected. Server is now frozen.
-[02:52:44] [Server thread/INFO]: quynhanh4187 left the game
-[02:53:44] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[02:04:29] [ServerMain/INFO]: [bootstrap] Running Java 26 (OpenJDK 64-Bit Server VM 26.0.2.1+1; Eclipse Adoptium Temurin-26.0.2.1+1) on Linux 7.0.0-1024-azure (amd64)
+[02:04:29] [ServerMain/INFO]: [bootstrap] Loading Paper 26.3-278-ver/26.3@3ea487e (2026-12-23T17:38:36Z) for Minecraft 26.3
+[02:04:29] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[02:04:29] [ServerMain/INFO]: [PluginInitializerManager] Initialized 0 plugins
+[02:04:33] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[02:04:33] [ServerMain/INFO]: [com.destroystokyo.paper.profile.PaperServicesDiscoveryService] Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[02:04:33] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 651.1ms
+[02:04:34] [ServerMain/INFO]: Found new data pack paper, loading it automatically
+[02:04:34] [Worker-Main-1/INFO]: No existing world data, creating new world
+[02:04:35] [Worker-Main-1/INFO]: Loaded 1866 advancements
+[02:04:36] [Server thread/INFO]: Starting minecraft server version 26.3
+[02:04:36] [Server thread/INFO]: Loading properties
+[02:04:36] [Server thread/INFO]: This server is running Paper version 26.3-278-ver/26.3@3ea487e (2026-12-23T17:38:36Z) (Implementing API version 26.3.build.278-stable)
+[02:04:36] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[02:04:36] [Server thread/INFO]: Using 4 threads for Netty based IO
+[02:04:36] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[02:04:36] [Server thread/INFO]: [MoonriseCommon] Paper is using 1 worker threads, 1 I/O threads
+[02:04:36] [Paper FMA initialiser/INFO]: [ca.spottedleaf.moonrise.common.util.FMA] FMA supported: true (CPU feature flag)
+[02:04:36] [Server thread/INFO]: Default game type: SURVIVAL
+[02:04:36] [Server thread/INFO]: Generating keypair
+[02:04:36] [Server thread/INFO]: Starting Minecraft server on *:5610
+[02:04:36] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+[02:04:36] [Server thread/INFO]: Paper: Using OpenSSL 3.x.x (Linux x86_64) cipher from Velocity.
+[02:04:37] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[02:04:37] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[02:04:37] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[02:04:37] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[02:04:37] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[02:04:37] [Server thread/INFO]: Preparing level "world"
+[02:04:37] [Server thread/INFO]: Selecting spawn point for level 'minecraft:overworld'...
+[02:04:41] [Server thread/INFO]: Selecting spawn point for level 'minecraft:the_nether'...
+[02:04:41] [Server thread/INFO]: Selecting spawn point for level 'minecraft:the_end'...
+[02:04:41] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:overworld'...
+[02:04:41] [Server thread/INFO]: Preparing spawn area: 100%
+[02:04:41] [Server thread/INFO]: Prepared spawn area in 4503 ms
+[02:04:41] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
+[02:04:41] [Server thread/INFO]: Preparing spawn area: 100%
+[02:04:41] [Server thread/INFO]: Prepared spawn area in 827 ms
+[02:04:41] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_end'...
+[02:04:41] [Server thread/INFO]: Preparing spawn area: 100%
+[02:04:41] [Server thread/INFO]: Prepared spawn area in 199 ms
+[02:04:41] [Server thread/INFO]: Done preparing level "world" (4.789s)
+[02:04:42] [Server thread/INFO]: [spark] Starting background profiler...
+[02:04:42] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[02:04:42] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[02:04:42] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[02:04:42] [Server thread/INFO]: Running delayed init tasks
+[02:04:42] [Server thread/INFO]: Done (13.651s)! For help, type "help"
+[02:05:31] [Server thread/INFO]: Stopping server
+[02:05:31] [Server thread/INFO]: Saving players
+[02:05:31] [Server thread/INFO]: Saving worlds
+[02:05:31] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[02:05:31] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:overworld'
+[02:05:31] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:overworld'
+[02:05:31] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:overworld'
+[02:05:31] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:overworld' in 0.00s
+[02:05:31] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:overworld'
+[02:05:31] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:overworld'
+[02:05:31] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[02:05:31] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_nether'
+[02:05:31] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_nether'
+[02:05:31] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_nether'
+[02:05:31] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_nether' in 0.00s
+[02:05:31] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_nether'
+[02:05:31] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_nether'
+[02:05:31] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[02:05:31] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_end'
+[02:05:31] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_end'
+[02:05:31] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_end'
+[02:05:31] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_end' in 0.00s
+[02:05:31] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_end'
+[02:05:31] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_end'
+[02:05:31] [Server thread/INFO]: Waiting for all RegionFile I/O tasks to complete...
+[02:05:31] [Server thread/INFO]: All RegionFile I/O tasks to complete
+[02:05:31] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
+[02:05:31] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...
